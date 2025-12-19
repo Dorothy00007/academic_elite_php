@@ -1,0 +1,125 @@
+body {
+  font-family: "Lato", sans-serif;
+  margin:0;
+}
+
+/*		navbar css codes start*/
+  
+#openbtn{
+/* overflow: hidden; */
+z-index: 10;
+margin-bottom: 10px;
+}
+
+#openbtn a{
+color:rgb(255, 247, 2);
+font-size: 20px;
+text-decoration: none;
+transition: color.5s;
+
+}
+#openbtn a:hover{
+color:red;
+}
+
+.sticky{
+position: fixed;
+top: 0;
+width: 100%;
+background-image: linear-gradient(to left top, #864af4, #8e42e7, #943bda, #9833cd, #9b2cc0);
+}
+
+/*		navbar css codes end*/
+/* admin side nav start */
+
+#mySidepanel{
+
+margin-top: 60px;
+width: 0;
+position: fixed;
+z-index: 1;
+height: 500px;
+top: 0;
+left: 0;
+/* width: 100%;  */
+background-image: linear-gradient(to left top, #864af4, #8e42e7, #943bda, #9833cd, #9b2cc0);
+overflow-x: hidden;
+transition: 0.5s;
+padding-top: 60px;
+}
+
+.sidepanel a {
+padding: 8px 8px 8px 32px;
+text-decoration: none;
+font-size: 20px;
+color: #fffdfd;
+display: block;
+transition: 0.3s;
+}
+
+.sidepanel a:hover {
+color: #f1f90d;
+}
+
+.sidepanel .closebtn {
+position: absolute;
+top: 0;
+right: 25px;
+font-size: 36px;
+}
+
+.openbtn{
+font-size: 20px;
+cursor: pointer;
+background-color: #854af400;
+color: white;
+padding: 20px 20px;
+border: none;
+}
+
+/* admin side nav end */
+
+/* enrollment table start */
+  .table1{
+    margin-top: 100px;
+  }
+
+  .table2,.table3,.table4,.table5,.table6,.table7{
+    margin-top: 70px;
+  }
+
+  table,th,td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 15px;
+}
+
+.update a{
+  color:green;
+}
+
+.delete a{
+  color:red;
+}
+
+.table1 tr:nth-child(odd){
+  background:#c2a5f3ca;
+}
+
+.table2 tr:nth-child(odd){
+  background:#c21aecca;
+}
+
+.table3 tr:nth-child(odd){
+  background:#fdbe90ca;
+}
+
+.table4 tr:nth-child(odd){
+  background:#bafff5ca;
+}
+
+.table5 tr:nth-child(odd){
+  background:#a270feca;
+}
+/* enrollment table start */
+
